@@ -1,0 +1,6 @@
+{
+  "name": "Portal Share",
+  "description": "Share files securely using WebRTC",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
